@@ -1,0 +1,8 @@
+{
+  "name": "Rumie Chord Studio 2",
+  "description": "Estudio profesional de reconocimiento automático de acordes, BPM y tonalidad con mástil de guitarra interactivo y teclado de piano sincronizado en tiempo real. Suite Rumie Music Tools en alianza con Instituto de las Artes de Chile.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
